@@ -72,11 +72,11 @@ I also configured a named volume and a bridge network.
 
 ## Docker Hub Repository
 
-https://hub.docker.com/r/YOUR_DOCKERHUB_USERNAME/love-calculator
+https://hub.docker.com/repositories/felixdibah/love-calculator
 
 ## GitHub Repository
 
-https://github.com/YOUR_GITHUB_USERNAME/docker-assignment
+https://github.com/Atomcyty/docker-assignment
 
 ## How to Stop the Application
 
@@ -94,3 +94,4 @@ I learned how to build a Python application, create a Docker
 image, run containers, configure persistent storage, establish
 Docker networking, use Docker Compose, and publish an image
 to Docker Hub.
+https://hub.docker.com/repositories/felixdibah
