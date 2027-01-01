@@ -72,7 +72,7 @@ I also configured a named volume and a bridge network.
 
 ## Docker Hub Repository
 
-https://hub.docker.com/repositories/felixdibah/love-calculator
+hub.docker.com/r/felixdibah/love-calculator
 
 ## GitHub Repository
 
